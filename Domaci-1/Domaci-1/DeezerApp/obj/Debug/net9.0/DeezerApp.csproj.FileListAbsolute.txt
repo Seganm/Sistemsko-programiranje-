@@ -1,0 +1,8 @@
+E:\za flesku\faks\III godina\sistemsko\Domaci\Domaci-1\DeezerApp\obj\Debug\net9.0\DeezerApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\za flesku\faks\III godina\sistemsko\Domaci\Domaci-1\DeezerApp\obj\Debug\net9.0\DeezerApp.AssemblyInfoInputs.cache
+E:\za flesku\faks\III godina\sistemsko\Domaci\Domaci-1\DeezerApp\obj\Debug\net9.0\DeezerApp.AssemblyInfo.cs
+E:\za flesku\faks\III godina\sistemsko\Domaci\Domaci-1\DeezerApp\obj\Debug\net9.0\DeezerApp.csproj.CoreCompileInputs.cache
+E:\za flesku\faks\III godina\sistemsko\Domaci\Domaci-1\Domaci-1\DeezerApp\obj\Debug\net9.0\DeezerApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\za flesku\faks\III godina\sistemsko\Domaci\Domaci-1\Domaci-1\DeezerApp\obj\Debug\net9.0\DeezerApp.AssemblyInfoInputs.cache
+E:\za flesku\faks\III godina\sistemsko\Domaci\Domaci-1\Domaci-1\DeezerApp\obj\Debug\net9.0\DeezerApp.AssemblyInfo.cs
+E:\za flesku\faks\III godina\sistemsko\Domaci\Domaci-1\Domaci-1\DeezerApp\obj\Debug\net9.0\DeezerApp.csproj.CoreCompileInputs.cache
